@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbie Dream Café & Bistro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,700&family=Montserrat:wght@400&family=Pacifico&family=Playfair+Display:wght@700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-container">
+      <div class="logo-group">
+        <a href="#" class="logo">Barbie Dream</a>
+        <span class="subtitle">café &amp; bistro</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#inicio">Barbie Dream</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#reservas" class="btn-reservar">reservar mesa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">Direto de Malibu</span>
+          <h1 class="hero-title">O café mais <span>rosa</span> do mundo</h1>
+          <p class="hero-description">
+            Burgers no brioche magenta, molho BARBIEcue,<br>
+            shakes com donut e drinks que brilham. Tudo pronto<br>
+            pra sua foto.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#cardapio" class="btn-primary">Ver cardápio</a>
+            <a href="#reservas" class="btn-outline">Reservar mesa vip</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>4.9</strong>
+              <span>AVALIAÇÃO</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>PÃO ROSA NATURAL</span>
+            </div>
+            <div class="stat-item">
+              <strong>+12K</strong>
+              <span>FOTOS POSTADAS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="img/hero.png" alt="Combo Barbie Dream Café">
+        </div>
+      </div>
+
+      <div class="ticker-bar">
+        <div class="ticker-content">
+          <span><span class="star">★</span> MOLHO BARBIECUE</span>
+          <span><span class="star">★</span> SHAKE COM DONUT</span>
+          <span><span class="star">★</span> DRINKS BARBIE &amp; KEN</span>
+          <span><span class="star">★</span> PÃO MAGENTA <span class="star">★</span></span>
+          <span><span class="star">★</span> MOLHO BARBIECUE</span>
+          <span><span class="star">★</span> SHAKE COM DONUT</span>
+          <span><span class="star">★</span> DRINKS BARBIE &amp; KEN</span>
+          <span><span class="star">★</span> PÃO MAGENTA <span class="star">★</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="cardapio">
+      <div class="menu-container">
+        <div class="menu-header">
+          <div class="menu-titles">
+            <span class="menu-subtitle">Cardápio mágico</span>
+            <h2 class="menu-title">Pratos &amp; drinks exclusivos</h2>
+          </div>
+
+          <div class="menu-filters">
+            <button class="filter-btn active">todos</button>
+            <button class="filter-btn">Burguers</button>
+            <button class="filter-btn">Drinks</button>
+            <button class="filter-btn">Doces</button>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/burger-malibu.png" alt="Malibu Mega-Glam Burger">
+              <span class="card-badge">Mais pedido</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Malibu Mega-Glam Burger</h3>
+                <p class="card-desc">Pão magenta artesanal, blend 180g, cheddar derretido, bacon crocante e molho secreto rosa.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 39,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/combo-barbie.png" alt="Combo Barbie Land Box">
+              <span class="card-badge">Coletável</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Combo Barbie Land Box</h3>
+                <p class="card-desc">Burger da casa, fritas rosas crocantes, molho BARBIEcue e caixinha colecionável.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 54,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/drink-duplo.png" alt="Drink Duplo Dreamscape">
+              <span class="card-badge">Barbie &amp; Ken</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Drink Duplo Dreamscape</h3>
+                <p class="card-desc">Dois drinks refrescantes com brilho comestível, frutas vermelhas e toque cítrico de Malibu.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 29,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/sunset-punch.png" alt="Malibu Sunset Punch">
+              <span class="card-badge">Praia</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Malibu Sunset Punch</h3>
+                <p class="card-desc">Soda italiana artesanal de morango e pêssego com espuma doce e cereja no topo.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 22,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/pink-shake.png" alt="Pink Shake & Donut">
+              <span class="card-badge">Doce</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Pink Shake &amp; Donut</h3>
+                <p class="card-desc">Milkshake cremoso de morango e baunilha coroado com chantilly e mini donut glacê.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 24,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-image">
+              <img src="img/bolo-morango.png" alt="Bolo de Morango dos Sonhos">
+              <span class="card-badge">Novo</span>
+            </div>
+            <div class="card-body">
+              <div class="card-info">
+                <h3 class="card-title">Bolo de Morango dos Sonhos</h3>
+                <p class="card-desc">Fatia fofinha de massa rosa com recheio de creme de baunilha e morangos frescos.</p>
+              </div>
+              <div class="card-footer">
+                <span class="card-price">R$ 18,90</span>
+                <button class="btn-add">+ Adicionar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-container">
+        <div class="about-image">
+          <img src="img/sobre-cafe.png" alt="Interior do Barbie Dream Café">
+        </div>
+
+        <div class="about-content">
+          <span class="about-subtitle">nossa história</span>
+          <h2 class="about-title">Cada prato é uma obra de arte.</h2>
+          <p class="about-description">
+            O Barbie Dream Café nasceu para transformar refeições em momentos mágicos.<br>
+            Nossos pães são tingidos com pitaia e beterraba, e cada drink foi pensado para render sabor — e fotos incríveis.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-card">
+              <span class="feature-icon"></span>
+              <h3 class="feature-title">Caixa em tamanho real</h3>
+              <p class="feature-desc">Cenários instagramáveis em todo o salão.</p>
+            </div>
+
+            <div class="feature-card">
+              <span class="feature-icon"></span>
+              <h3 class="feature-title">Drinks autorais</h3>
+              <p class="feature-desc">Coquetéis rosa e azul com mirtilos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="avaliacoes">
+      <div class="reviews-container">
+        <h2 class="reviews-title">Quem provou, <span>amou</span>.</h2>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote class="review-quote">“O Drink Duplo Dreamscape é perfeito para casais. Ambiente lindo e atendimento 10/10.”</blockquote>
+            <p class="review-author">Juliana Silva · <span>São Paulo, SP</span></p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote class="review-quote">“O Drink Duplo Dreamscape é perfeito para casais. Ambiente lindo e atendimento 10/10.”</blockquote>
+            <p class="review-author">Camila &amp; Lucas · <span>Campinas, SP</span></p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <blockquote class="review-quote">“O Drink Duplo Dreamscape é perfeito para casais. Ambiente lindo e atendimento 10/10.”</blockquote>
+            <p class="review-author">Beatriz Mendes · <span>Santos, SP</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservations-section" id="reservas">
+      <div class="reservations-container">
+        <div class="reservations-info">
+          <span class="reservations-subtitle">reservas</span>
+          <h2 class="reservations-title">Planeje sua visita VIP</h2>
+          <p class="reservations-desc">Garanta sua mesa perto dos cenários e da Caixa da Barbie.</p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF1493" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div class="contact-text">
+                <strong>Endereço</strong>
+                <span>Al. Gabriel Monteiro da Silva, 1959 — São Paulo, SP</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF1493" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div class="contact-text">
+                <strong>Telefone &amp; WhatsApp</strong>
+                <span>(11) 98765-4321</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF1493" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div class="contact-text">
+                <strong>Horário</strong>
+                <span>Terça a domingo, 12h às 23h30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-card">
+          <div class="form-group">
+            <label for="nome">NOME COMPLETO</label>
+            <input type="text" id="nome" placeholder="Barbara Roberts">
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-MAIL</label>
+            <input type="email" id="email" placeholder="voce@email.com">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="data">DATA</label>
+              <input type="text" id="data" placeholder="dd/mm/aaaa">
+            </div>
+
+            <div class="form-group">
+              <label for="horario">HORÁRIO</label>
+              <select id="horario">
+                <option>12:30 - Almoço Vip</option>
+                <option>16:00 - Café da Tarde</option>
+                <option>20:00 - Jantar Glam</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pessoas">PESSOAS</label>
+              <select id="pessoas">
+                <option>2 pessoas</option>
+                <option>4 pessoas</option>
+                <option>6 pessoas</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mesa">MESA PREFERIDA</label>
+              <select id="mesa">
+                <option>Varanda Malibu</option>
+                <option>Caixa da Barbie</option>
+                <option>Salão Principal</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit">confirmar reserva</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">Barbie Dream</a>
+        <p class="footer-copy">© 2026 Barbie Dream Café — restaurante fictício.</p>
+      </div>
+
+      <p class="footer-credits">Projeto SENAI · Linguagem de Marcação · Instrutor Matheus Alvarez</p>
+    </div>
+  </footer>
+
+</body>
+</html>
